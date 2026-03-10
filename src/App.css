@@ -1,0 +1,105 @@
+body{
+  margin:0;
+  background:black;
+  color:white;
+  font-family:sans-serif;
+}
+
+.App{
+  position:relative;
+}
+
+.content{
+  position:absolute;
+  top:50%;
+  left:50%;
+  transform:translate(-50%,-50%);
+  text-align:center;
+  width:90%;
+  max-width:800px;
+}
+
+.message-container{
+  text-align:center;
+}
+
+.title{
+  font-size:36px;
+  margin-bottom:20px;
+  color:#ffffff;
+}
+
+.message{
+  font-size:28px;
+  margin-top: 40px;
+  margin-bottom:40px;
+  white-space:pre-line;
+  line-height: 1.5;
+}
+
+.star{
+  font-size:50px;
+  margin:10px;
+  cursor:pointer;
+}
+
+.popup{
+  margin-top:24px;
+  font-size:20px;
+}
+
+/* ================= */
+/* Tablet Responsive */
+/* ================= */
+
+@media (max-width: 1024px){
+
+  .title{
+    font-size:30px;
+  }
+
+  .message{
+    font-size:24px;
+  }
+
+  .star{
+    font-size:40px;
+  }
+
+  .popup{
+    font-size:18px;
+  }
+
+}
+
+/* ================= */
+/* Mobile Responsive */
+/* ================= */
+
+@media (max-width: 600px){
+
+  .content{
+    width:92%;
+  }
+
+  .title{
+    font-size:24px;
+    margin-bottom:16px;
+  }
+
+  .message{
+    font-size:16px;
+    line-height:1.5;
+    letter-spacing: 0;
+  }
+
+  .star{
+    font-size:34px;
+    margin:6px;
+  }
+
+  .popup{
+    font-size:16px;
+  }
+
+}
